@@ -1,0 +1,1 @@
+import{o as e}from"./matchContext-zDGlrR6d.js";import{t}from"./Screen-C9Qwexcv.js";var n=e(),r=()=>(0,n.jsx)(t,{title:`Unknown state`,back:`/states`,children:(0,n.jsx)(`p`,{children:`This state isn't in the gallery.`})});export{r as notFoundComponent};

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "pmbp.eval-manifest",
+  "collectionId": "col_j7kzrzkjhahf",
+  "split": "test",
+  "seed": "pmbp-split-v1",
+  "ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "rubricId": "rub_provisional01",
+  "rubricVersion": "0.1.0",
+  "includesExpertLabels": false,
+  "counts": {
+    "assets": 7,
+    "groups": 1
+  },
+  "groups": [
+    {
+      "groupId": "evt_3hzs53km5j6v",
+      "eventIds": [
+        "evt_3hzs53km5j6v",
+        "evt_qxn5cc6qdqaz"
+      ],
+      "familyGroupIds": [
+        "fam_4taqvchjnpex"
+      ],
+      "clusterIds": [
+        "clu_9g644rhs3wre"
+      ],
+      "assignedBy": "auto",
+      "assetCount": 7
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "ast_aqcnztw4qxkz",
+      "eventId": "evt_3hzs53km5j6v",
+      "clusterId": "clu_9g644rhs3wre",
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_jr93jbxkfy4e",
+      "eventId": "evt_3hzs53km5j6v",
+      "clusterId": "clu_9g644rhs3wre",
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_mqpaegq27ghp",
+      "eventId": "evt_3hzs53km5j6v",
+      "clusterId": null,
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_azq6y4nrvd9g",
+      "eventId": "evt_3hzs53km5j6v",
+      "clusterId": null,
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_yzaezckddg8g",
+      "eventId": "evt_qxn5cc6qdqaz",
+      "clusterId": null,
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_rp8te2px7tmh",
+      "eventId": "evt_qxn5cc6qdqaz",
+      "clusterId": null,
+      "context": "travel",
+      "split": "test"
+    },
+    {
+      "assetId": "ast_qpjbqxjy4f2y",
+      "eventId": "evt_qxn5cc6qdqaz",
+      "clusterId": null,
+      "context": "travel",
+      "split": "test"
+    }
+  ]
+}

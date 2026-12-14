@@ -1,0 +1,1 @@
+var e=`1.0.0`,t=[`family`,`travel`,`social`,`print`,`burst`,`custom`];export{e as n,t};

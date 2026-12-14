@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "pmbp.selection-rules",
+  "description": "The rules this tool enforces when recording, splitting and comparing selections. Each rule names the code that implements it and is covered by a test in src/test.",
+  "vocabulary": {
+    "context": ["family", "travel", "social", "print", "burst", "custom"],
+    "split": ["train", "validation", "test"],
+    "comparisonOutcome": ["a", "b", "tie", "skip"],
+    "printSuitability": ["suitable", "needs_edit", "unsuitable", "unknown"],
+    "scales": ["technical", "composition", "storytelling", "emotional"],
+    "scoreRange": { "min": 1, "max": 10, "special": ["unknown", null] }
+  },
+  "rules": [
+    { "id": "unlabeled-is-not-rejection", "statement": "selected = null means no decision. It is never counted as a rejection and is excluded from every evaluation denominator.", "implementedIn": ["core/project.ts", "core/evaluation.ts"] },
+    { "id": "must-keep-implies-selected", "statement": "pinned = true requires selected = true. Rejecting or clearing a decision removes must-keep.", "implementedIn": ["core/project.ts"] },
+    { "id": "must-keep-independent-of-quality", "statement": "No score changes selected or pinned. A photo with low technical quality can be must-keep.", "implementedIn": ["core/reducer.ts"] },
+    { "id": "scales-are-independent", "statement": "The four scales are stored and edited separately. unknown and null are not low scores.", "implementedIn": ["core/schema.ts"] },
+    { "id": "alternatives-same-event", "statement": "An acceptable alternative is another asset of the same event. Links that would cross events are dropped when photos move.", "implementedIn": ["core/reducer.ts", "core/imports.ts"] },
+    { "id": "comparison-does-not-decide", "statement": "A pairwise outcome records a preference only. It never changes selected or pinned. One outcome is kept per pair.", "implementedIn": ["core/reducer.ts"] },
+    { "id": "opaque-ids", "statement": "Asset, event, cluster, group and collection IDs are random. They are never derived from file names, paths, dates or content.", "implementedIn": ["core/ids.ts"] },
+    { "id": "split-by-whole-group", "statement": "All events of a family group, and all events linked by a near-duplicate cluster, share one split. Assignment is deterministic for a given seed, ratios and grouping.", "implementedIn": ["core/splits.ts"] },
+    { "id": "no-split-leakage", "statement": "No event, family group or cluster may appear in more than one split. Manifests are refused while this check or a blocking conflict fails.", "implementedIn": ["core/splits.ts", "core/exports.ts"] },
+    { "id": "unassigned-is-flagged", "statement": "Assets without an event belong to no split and are reported, not silently assigned.", "implementedIn": ["core/splits.ts"] },
+    { "id": "predictions-strict-ids", "statement": "A predictions file with any unknown or repeated asset ID, or a different collection, is rejected as a whole.", "implementedIn": ["core/evaluation.ts"] },
+    { "id": "explicit-denominators", "statement": "Every evaluation ratio reports numerator and denominator and is undefined, not zero, when the denominator is zero.", "implementedIn": ["core/evaluation.ts"] },
+    { "id": "standard-exports-exclude-free-text", "statement": "Dataset exports contain no photos, file names, paths, EXIF, hashes or notes. Notes and event names are added only by explicit opt-in.", "implementedIn": ["core/exports.ts"] },
+    { "id": "imports-are-non-destructive", "statement": "Imports are validated first and applied only on confirmation. Invalid JSON, duplicate IDs or rule violations reject the file; differing labels are reported as conflicts.", "implementedIn": ["core/imports.ts"] }
+  ],
+  "metrics": {
+    "strictRetention": "expert-selected assets also selected by the prediction ÷ expert-selected assets",
+    "retentionWithAlternatives": "expert-selected assets selected directly or through one of their alternatives ÷ expert-selected assets",
+    "allowedReplacements": "missed expert-selected assets covered by an alternative ÷ expert-selected assets the prediction did not select",
+    "missedEssential": "must-keep assets with neither the asset nor an alternative selected ÷ must-keep assets",
+    "predictedOnRejected": "predicted selections the expert rejected ÷ predicted selections on labelled assets"
+  }
+}

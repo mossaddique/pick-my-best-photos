@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pmbp:expert-label-schema:1.0.0",
+  "title": "Pick My Best Photos — expert label records",
+  "description": "Shape of one line of the labels JSONL export (kind pmbp.label) and of the pairwise JSONL export (kind pmbp.pairwise). Standard exports never contain photos, file names, paths, EXIF, hashes or notes. The optional free-text fields appear only when the operator opts in.",
+  "oneOf": [{ "$ref": "#/$defs/label" }, { "$ref": "#/$defs/pairwise" }],
+  "$defs": {
+    "opaqueId": {
+      "type": "string",
+      "pattern": "^[a-z]{3}_[a-z0-9]{6,40}$",
+      "description": "Random identifier with a type prefix. Never derived from a file name, path, date or content."
+    },
+    "code": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,39}$" },
+    "context": { "enum": ["family", "travel", "social", "print", "burst", "custom"] },
+    "split": { "enum": ["train", "validation", "test", "unassigned"] },
+    "score": {
+      "description": "1–10, \"unknown\" when the expert cannot judge, null when not scored yet. Neither unknown nor null means a low score.",
+      "oneOf": [{ "type": "integer", "minimum": 1, "maximum": 10 }, { "const": "unknown" }, { "type": "null" }]
+    },
+    "label": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion", "kind", "collectionId", "assetId", "eventId", "clusterId", "context", "split", "labelState",
+        "selected", "pinned", "reasonCodes", "alternatives", "scores", "feelingTags", "printSuitability",
+        "uniqueMoment", "rubricId", "rubricVersion"
+      ],
+      "properties": {
+        "schemaVersion": { "const": "1.0.0" },
+        "kind": { "const": "pmbp.label" },
+        "collectionId": { "$ref": "#/$defs/opaqueId" },
+        "assetId": { "$ref": "#/$defs/opaqueId" },
+        "eventId": { "oneOf": [{ "$ref": "#/$defs/opaqueId" }, { "type": "null" }] },
+        "clusterId": { "oneOf": [{ "$ref": "#/$defs/opaqueId" }, { "type": "null" }], "description": "Near-duplicate set." },
+        "context": { "$ref": "#/$defs/context" },
+        "split": { "$ref": "#/$defs/split" },
+        "labelState": { "enum": ["unlabeled", "selected", "rejected"], "description": "Derived from selected. unlabeled is not a rejection." },
+        "selected": { "type": ["boolean", "null"], "description": "true = keep, false = rejected, null = no decision yet." },
+        "pinned": { "type": "boolean", "description": "Must-keep. Requires selected = true. Independent of the scores." },
+        "reasonCodes": { "type": "array", "items": { "$ref": "#/$defs/code" }, "uniqueItems": true },
+        "alternatives": { "type": "array", "items": { "$ref": "#/$defs/opaqueId" }, "uniqueItems": true, "description": "Other assets of the same event that are an acceptable replacement." },
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["technical", "composition", "storytelling", "emotional"],
+          "properties": {
+            "technical": { "$ref": "#/$defs/score" },
+            "composition": { "$ref": "#/$defs/score" },
+            "storytelling": { "$ref": "#/$defs/score" },
+            "emotional": { "$ref": "#/$defs/score" }
+          }
+        },
+        "feelingTags": { "type": "array", "items": { "$ref": "#/$defs/code" }, "uniqueItems": true },
+        "printSuitability": { "enum": ["suitable", "needs_edit", "unsuitable", "unknown", null] },
+        "uniqueMoment": { "type": ["boolean", "null"] },
+        "rubricId": { "$ref": "#/$defs/opaqueId" },
+        "rubricVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "eventName": { "type": "string", "description": "Free text. Opt-in only." },
+        "note": { "type": "string", "maxLength": 4000, "description": "Free text. Opt-in only." }
+      },
+      "if": { "properties": { "pinned": { "const": true } } },
+      "then": { "properties": { "selected": { "const": true } } }
+    },
+    "pairwise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion", "kind", "collectionId", "comparisonId", "assetIdA", "assetIdB", "outcome",
+        "preferredAssetId", "reasonCodes", "context", "eventId", "split"
+      ],
+      "properties": {
+        "schemaVersion": { "const": "1.0.0" },
+        "kind": { "const": "pmbp.pairwise" },
+        "collectionId": { "$ref": "#/$defs/opaqueId" },
+        "comparisonId": { "$ref": "#/$defs/opaqueId" },
+        "assetIdA": { "$ref": "#/$defs/opaqueId" },
+        "assetIdB": { "$ref": "#/$defs/opaqueId" },
+        "outcome": { "enum": ["a", "b", "tie", "skip"], "description": "skip means no judgement was made." },
+        "preferredAssetId": { "oneOf": [{ "$ref": "#/$defs/opaqueId" }, { "type": "null" }], "description": "Derived: the preferred asset, null for tie and skip." },
+        "reasonCodes": { "type": "array", "items": { "$ref": "#/$defs/code" }, "uniqueItems": true },
+        "context": { "$ref": "#/$defs/context" },
+        "eventId": { "oneOf": [{ "$ref": "#/$defs/opaqueId" }, { "type": "null" }] },
+        "split": { "enum": ["train", "validation", "test", "unassigned", "mixed"] }
+      }
+    }
+  }
+}

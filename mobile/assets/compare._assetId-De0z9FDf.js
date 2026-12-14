@@ -1,0 +1,1 @@
+import{o as e}from"./matchContext-zDGlrR6d.js";import{t}from"./Screen-C9Qwexcv.js";var n=e(),r=()=>(0,n.jsx)(t,{title:`Not found`,back:`/results`,children:(0,n.jsx)(`p`,{children:`This sample photo doesn't exist.`})});export{r as notFoundComponent};

@@ -1,0 +1,1 @@
+import{F as e,N as t}from"./matchContext-zDGlrR6d.js";import{c as n,i as r,n as i}from"./store-CQY_YfBg.js";var a=e(t(),1);function o(){let e=i(),t=r(e),o=(0,a.useMemo)(()=>n(e,t),[e,t]);return{s:e,c:t,sel:o,selected:(0,a.useMemo)(()=>new Map(o.items.map(e=>[e.assetId,e])),[o]),hasAccess:e.access===`full`||e.access===`limited`}}export{o as t};

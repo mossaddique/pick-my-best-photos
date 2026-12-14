@@ -1,0 +1,263 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "pmbp.rubric",
+  "rubricId": "rub_provisional01",
+  "version": "0.1.0",
+  "status": "provisional",
+  "title": "Provisional expert rubric",
+  "scales": [
+    {
+      "key": "technical",
+      "label": "Technical quality",
+      "question": "How well is the photo executed: focus, exposure, noise, motion?",
+      "anchors": [
+        {
+          "min": 1,
+          "max": 2,
+          "text": "Unusable: subject lost to blur, exposure or noise."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "text": "Clear flaws that are visible at album size."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "text": "Acceptable: minor softness or exposure issues."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "text": "Clean: sharp where it matters, well exposed."
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "text": "Excellent: holds up at large print size."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "label": "Composition",
+      "question": "How well do framing, balance and timing serve the subject?",
+      "anchors": [
+        {
+          "min": 1,
+          "max": 2,
+          "text": "Subject cut off or lost in the frame."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "text": "Awkward framing or strong distractions."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "text": "Readable, ordinary framing."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "text": "Deliberate framing with a clear subject."
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "text": "Striking and balanced; nothing to change."
+        }
+      ]
+    },
+    {
+      "key": "storytelling",
+      "label": "Storytelling",
+      "question": "How much of the event does this single frame explain?",
+      "anchors": [
+        {
+          "min": 1,
+          "max": 2,
+          "text": "No sense of what was happening."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "text": "A fragment: needs other photos to make sense."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "text": "Shows where and who, little of what."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "text": "Shows the moment and its setting."
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "text": "The whole event in one frame."
+        }
+      ]
+    },
+    {
+      "key": "emotional",
+      "label": "Emotional significance",
+      "question": "How much would the family miss this photo if it were gone?",
+      "anchors": [
+        {
+          "min": 1,
+          "max": 2,
+          "text": "Would not be missed."
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "text": "Pleasant, easily replaced."
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "text": "A nice reminder of the day."
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "text": "A moment people will ask to see again."
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "text": "Irreplaceable for the people in it."
+        }
+      ]
+    }
+  ],
+  "feelingTags": [
+    {
+      "code": "joy",
+      "label": "Joy"
+    },
+    {
+      "code": "pride",
+      "label": "Pride"
+    },
+    {
+      "code": "togetherness",
+      "label": "Togetherness"
+    },
+    {
+      "code": "tenderness",
+      "label": "Tenderness"
+    },
+    {
+      "code": "calm",
+      "label": "Calm"
+    },
+    {
+      "code": "awe",
+      "label": "Awe"
+    },
+    {
+      "code": "humour",
+      "label": "Humour"
+    },
+    {
+      "code": "nostalgia",
+      "label": "Nostalgia"
+    },
+    {
+      "code": "bittersweet",
+      "label": "Bittersweet"
+    }
+  ],
+  "reasonCodes": [
+    {
+      "code": "peak_moment",
+      "label": "Peak of the moment",
+      "polarity": "keep"
+    },
+    {
+      "code": "emotional_significance",
+      "label": "Matters to the people in it",
+      "polarity": "keep"
+    },
+    {
+      "code": "group_complete",
+      "label": "Everyone is in the frame",
+      "polarity": "keep"
+    },
+    {
+      "code": "best_of_cluster",
+      "label": "Best of similar shots",
+      "polarity": "keep"
+    },
+    {
+      "code": "sharp_focus",
+      "label": "Sharp where it matters",
+      "polarity": "keep"
+    },
+    {
+      "code": "good_composition",
+      "label": "Well composed",
+      "polarity": "keep"
+    },
+    {
+      "code": "good_light",
+      "label": "Flattering light",
+      "polarity": "keep"
+    },
+    {
+      "code": "tells_story",
+      "label": "Tells the story",
+      "polarity": "keep"
+    },
+    {
+      "code": "weaker_duplicate",
+      "label": "Weaker than a similar shot",
+      "polarity": "reject"
+    },
+    {
+      "code": "motion_blur",
+      "label": "Motion blur",
+      "polarity": "reject"
+    },
+    {
+      "code": "out_of_focus",
+      "label": "Out of focus",
+      "polarity": "reject"
+    },
+    {
+      "code": "exposure_problem",
+      "label": "Too dark or too bright",
+      "polarity": "reject"
+    },
+    {
+      "code": "awkward_framing",
+      "label": "Awkward framing",
+      "polarity": "reject"
+    },
+    {
+      "code": "eyes_closed",
+      "label": "Eyes closed or mid-blink",
+      "polarity": "reject"
+    },
+    {
+      "code": "no_clear_subject",
+      "label": "No clear subject",
+      "polarity": "reject"
+    },
+    {
+      "code": "distracting_background",
+      "label": "Distracting background",
+      "polarity": "reject"
+    },
+    {
+      "code": "personal_preference",
+      "label": "Personal preference",
+      "polarity": "either"
+    }
+  ]
+}

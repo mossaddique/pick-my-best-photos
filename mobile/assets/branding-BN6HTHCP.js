@@ -1,0 +1,1 @@
+var e={productName:`Pick My Best Photos`,projectTitle:`Pick My Best Photos — Mobile Experience`,shortName:`Best Photos`,tagline:`Private photo picks you can always change.`,proposedDomain:null,prototypeLabel:`Prototype · sample data`};export{e as t};

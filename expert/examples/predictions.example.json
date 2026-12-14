@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "pmbp.predictions",
+  "collectionId": "col_j7kzrzkjhahf",
+  "predictions": [
+    {
+      "assetId": "ast_b7e4cs5eef9z",
+      "selected": true
+    },
+    {
+      "assetId": "ast_pj9a7r52pqrv",
+      "selected": false
+    },
+    {
+      "assetId": "ast_tp9phrxcy42h",
+      "selected": false
+    },
+    {
+      "assetId": "ast_h3myh4cnsgcm",
+      "selected": true
+    },
+    {
+      "assetId": "ast_9e5x8xfxa6p5",
+      "selected": false
+    },
+    {
+      "assetId": "ast_66jsb7wkq4kw",
+      "selected": false
+    },
+    {
+      "assetId": "ast_jbzgwyxqjnn6",
+      "selected": false
+    },
+    {
+      "assetId": "ast_znhdr448ybx9",
+      "selected": false
+    },
+    {
+      "assetId": "ast_jta3qr7vqa28",
+      "selected": true
+    },
+    {
+      "assetId": "ast_qntdgwhtqtwx",
+      "selected": true
+    },
+    {
+      "assetId": "ast_s6v6xe34kygv",
+      "selected": false
+    },
+    {
+      "assetId": "ast_833atnwgxzar",
+      "selected": true
+    },
+    {
+      "assetId": "ast_vgfwvt8ttk4r",
+      "selected": false
+    },
+    {
+      "assetId": "ast_kb7qmxspdwv5",
+      "selected": true
+    },
+    {
+      "assetId": "ast_scsvcdh9agsz",
+      "selected": false
+    },
+    {
+      "assetId": "ast_fxh7ehvm2jdh",
+      "selected": true
+    },
+    {
+      "assetId": "ast_59e7gab9kmtg",
+      "selected": true
+    },
+    {
+      "assetId": "ast_s284p64w6mz5",
+      "selected": false
+    },
+    {
+      "assetId": "ast_aqcnztw4qxkz",
+      "selected": true
+    },
+    {
+      "assetId": "ast_jr93jbxkfy4e",
+      "selected": false
+    },
+    {
+      "assetId": "ast_mqpaegq27ghp",
+      "selected": false
+    },
+    {
+      "assetId": "ast_azq6y4nrvd9g",
+      "selected": false
+    },
+    {
+      "assetId": "ast_yzaezckddg8g",
+      "selected": true
+    },
+    {
+      "assetId": "ast_rp8te2px7tmh",
+      "selected": false
+    },
+    {
+      "assetId": "ast_qpjbqxjy4f2y",
+      "selected": false
+    },
+    {
+      "assetId": "ast_xae39bvtpetb",
+      "selected": false
+    },
+    {
+      "assetId": "ast_5mxjak3agwcg",
+      "selected": false
+    },
+    {
+      "assetId": "ast_fv7rgfqf55a7",
+      "selected": false
+    }
+  ]
+}

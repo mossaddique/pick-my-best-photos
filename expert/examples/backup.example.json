@@ -1,0 +1,1005 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "pmbp.backup",
+  "exportedAt": "2026-01-01T00:00:00.000Z",
+  "includesFreeText": false,
+  "project": {
+    "schemaVersion": "1.0.0",
+    "kind": "pmbp.project",
+    "collectionId": "col_j7kzrzkjhahf",
+    "assets": [
+      {
+        "assetId": "ast_b7e4cs5eef9z",
+        "eventId": "evt_5v5nha8gmzfb",
+        "clusterId": "clu_9cabfwehta7k",
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-01",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_pj9a7r52pqrv",
+        "eventId": "evt_5v5nha8gmzfb",
+        "clusterId": "clu_9cabfwehta7k",
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-02",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_tp9phrxcy42h",
+        "eventId": "evt_5v5nha8gmzfb",
+        "clusterId": "clu_9cabfwehta7k",
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-03",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_h3myh4cnsgcm",
+        "eventId": "evt_5v5nha8gmzfb",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-04",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_9e5x8xfxa6p5",
+        "eventId": "evt_5v5nha8gmzfb",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-05",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_66jsb7wkq4kw",
+        "eventId": "evt_zbf8gr46qexs",
+        "clusterId": "clu_2tkqcbzc3ckp",
+        "context": "burst",
+        "origin": "demo",
+        "demoKey": "demo-06",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_jbzgwyxqjnn6",
+        "eventId": "evt_zbf8gr46qexs",
+        "clusterId": "clu_2tkqcbzc3ckp",
+        "context": "burst",
+        "origin": "demo",
+        "demoKey": "demo-07",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_znhdr448ybx9",
+        "eventId": "evt_zbf8gr46qexs",
+        "clusterId": "clu_2tkqcbzc3ckp",
+        "context": "burst",
+        "origin": "demo",
+        "demoKey": "demo-08",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_jta3qr7vqa28",
+        "eventId": "evt_srssgmazaekv",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-09",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_qntdgwhtqtwx",
+        "eventId": "evt_srssgmazaekv",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-10",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_s6v6xe34kygv",
+        "eventId": "evt_srssgmazaekv",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-11",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_833atnwgxzar",
+        "eventId": "evt_xmakg8cpq73t",
+        "clusterId": "clu_wjdh735rpjrr",
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-12",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_vgfwvt8ttk4r",
+        "eventId": "evt_xmakg8cpq73t",
+        "clusterId": "clu_wjdh735rpjrr",
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-13",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_kb7qmxspdwv5",
+        "eventId": "evt_xmakg8cpq73t",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-14",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_scsvcdh9agsz",
+        "eventId": "evt_xmakg8cpq73t",
+        "clusterId": null,
+        "context": "family",
+        "origin": "demo",
+        "demoKey": "demo-15",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_fxh7ehvm2jdh",
+        "eventId": "evt_dqxcn4jj94aa",
+        "clusterId": null,
+        "context": "social",
+        "origin": "demo",
+        "demoKey": "demo-16",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_59e7gab9kmtg",
+        "eventId": "evt_dqxcn4jj94aa",
+        "clusterId": null,
+        "context": "social",
+        "origin": "demo",
+        "demoKey": "demo-17",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_s284p64w6mz5",
+        "eventId": "evt_dqxcn4jj94aa",
+        "clusterId": null,
+        "context": "social",
+        "origin": "demo",
+        "demoKey": "demo-18",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_aqcnztw4qxkz",
+        "eventId": "evt_3hzs53km5j6v",
+        "clusterId": "clu_9g644rhs3wre",
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-19",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_jr93jbxkfy4e",
+        "eventId": "evt_3hzs53km5j6v",
+        "clusterId": "clu_9g644rhs3wre",
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-20",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_mqpaegq27ghp",
+        "eventId": "evt_3hzs53km5j6v",
+        "clusterId": null,
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-21",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_azq6y4nrvd9g",
+        "eventId": "evt_3hzs53km5j6v",
+        "clusterId": null,
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-22",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_yzaezckddg8g",
+        "eventId": "evt_qxn5cc6qdqaz",
+        "clusterId": null,
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-23",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_rp8te2px7tmh",
+        "eventId": "evt_qxn5cc6qdqaz",
+        "clusterId": null,
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-24",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_qpjbqxjy4f2y",
+        "eventId": "evt_qxn5cc6qdqaz",
+        "clusterId": null,
+        "context": "travel",
+        "origin": "demo",
+        "demoKey": "demo-25",
+        "width": 800,
+        "height": 600
+      },
+      {
+        "assetId": "ast_xae39bvtpetb",
+        "eventId": "evt_49fzxd2fyny8",
+        "clusterId": "clu_7356p92z2sbt",
+        "context": "print",
+        "origin": "demo",
+        "demoKey": "demo-26",
+        "width": 600,
+        "height": 800
+      },
+      {
+        "assetId": "ast_5mxjak3agwcg",
+        "eventId": "evt_49fzxd2fyny8",
+        "clusterId": "clu_7356p92z2sbt",
+        "context": "print",
+        "origin": "demo",
+        "demoKey": "demo-27",
+        "width": 600,
+        "height": 800
+      },
+      {
+        "assetId": "ast_fv7rgfqf55a7",
+        "eventId": "evt_49fzxd2fyny8",
+        "clusterId": null,
+        "context": "print",
+        "origin": "demo",
+        "demoKey": "demo-28",
+        "width": 600,
+        "height": 800
+      }
+    ],
+    "events": [
+      {
+        "eventId": "evt_5v5nha8gmzfb",
+        "name": "Event 1",
+        "context": "family",
+        "familyGroupId": "fam_qyy5vvtfwtbr"
+      },
+      {
+        "eventId": "evt_zbf8gr46qexs",
+        "name": "Event 2",
+        "context": "burst",
+        "familyGroupId": "fam_qyy5vvtfwtbr"
+      },
+      {
+        "eventId": "evt_srssgmazaekv",
+        "name": "Event 3",
+        "context": "family",
+        "familyGroupId": "fam_qyy5vvtfwtbr"
+      },
+      {
+        "eventId": "evt_xmakg8cpq73t",
+        "name": "Event 4",
+        "context": "family",
+        "familyGroupId": "fam_eybdr59ce6h7"
+      },
+      {
+        "eventId": "evt_dqxcn4jj94aa",
+        "name": "Event 5",
+        "context": "social",
+        "familyGroupId": "fam_eybdr59ce6h7"
+      },
+      {
+        "eventId": "evt_3hzs53km5j6v",
+        "name": "Event 6",
+        "context": "travel",
+        "familyGroupId": "fam_4taqvchjnpex"
+      },
+      {
+        "eventId": "evt_qxn5cc6qdqaz",
+        "name": "Event 7",
+        "context": "travel",
+        "familyGroupId": "fam_4taqvchjnpex"
+      },
+      {
+        "eventId": "evt_49fzxd2fyny8",
+        "name": "Event 8",
+        "context": "print",
+        "familyGroupId": null
+      }
+    ],
+    "familyGroups": [
+      {
+        "familyGroupId": "fam_qyy5vvtfwtbr",
+        "name": "Group 1"
+      },
+      {
+        "familyGroupId": "fam_eybdr59ce6h7",
+        "name": "Group 2"
+      },
+      {
+        "familyGroupId": "fam_4taqvchjnpex",
+        "name": "Group 3"
+      }
+    ],
+    "labels": {
+      "ast_b7e4cs5eef9z": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 7,
+          "storytelling": 7,
+          "emotional": 7
+        },
+        "feelingTags": [
+          "joy"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "good_composition",
+          "sharp_focus"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_pj9a7r52pqrv": {
+        "selected": true,
+        "pinned": true,
+        "alternatives": [
+          "ast_b7e4cs5eef9z"
+        ],
+        "scores": {
+          "technical": 4,
+          "composition": 7,
+          "storytelling": 9,
+          "emotional": 10
+        },
+        "feelingTags": [
+          "joy",
+          "pride"
+        ],
+        "printSuitability": "needs_edit",
+        "reasonCodes": [
+          "emotional_significance",
+          "peak_moment"
+        ],
+        "uniqueMoment": true
+      },
+      "ast_tp9phrxcy42h": {
+        "selected": false,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 3,
+          "composition": 6,
+          "storytelling": 4,
+          "emotional": 3
+        },
+        "feelingTags": [],
+        "printSuitability": "unsuitable",
+        "reasonCodes": [
+          "exposure_problem",
+          "weaker_duplicate"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_h3myh4cnsgcm": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 8,
+          "storytelling": 8,
+          "emotional": 8
+        },
+        "feelingTags": [
+          "togetherness"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "group_complete"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_9e5x8xfxa6p5": {
+        "selected": false,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 6,
+          "composition": 3,
+          "storytelling": 5,
+          "emotional": 5
+        },
+        "feelingTags": [],
+        "printSuitability": null,
+        "reasonCodes": [
+          "awkward_framing"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_66jsb7wkq4kw": {
+        "selected": false,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 7,
+          "composition": 6,
+          "storytelling": 6,
+          "emotional": 6
+        },
+        "feelingTags": [],
+        "printSuitability": null,
+        "reasonCodes": [
+          "weaker_duplicate"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_jbzgwyxqjnn6": {
+        "selected": true,
+        "pinned": true,
+        "alternatives": [
+          "ast_znhdr448ybx9"
+        ],
+        "scores": {
+          "technical": 8,
+          "composition": 8,
+          "storytelling": 9,
+          "emotional": 9
+        },
+        "feelingTags": [
+          "joy",
+          "pride"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "peak_moment",
+          "sharp_focus"
+        ],
+        "uniqueMoment": true
+      },
+      "ast_znhdr448ybx9": {
+        "selected": false,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 3,
+          "composition": 6,
+          "storytelling": 8,
+          "emotional": 8
+        },
+        "feelingTags": [],
+        "printSuitability": null,
+        "reasonCodes": [
+          "motion_blur"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_jta3qr7vqa28": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 7,
+          "storytelling": 6,
+          "emotional": 6
+        },
+        "feelingTags": [
+          "calm"
+        ],
+        "printSuitability": null,
+        "reasonCodes": [
+          "good_composition"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_qntdgwhtqtwx": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 8,
+          "storytelling": 8,
+          "emotional": 8
+        },
+        "feelingTags": [
+          "joy",
+          "togetherness"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "group_complete",
+          "peak_moment"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_833atnwgxzar": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 8,
+          "storytelling": 7,
+          "emotional": 7
+        },
+        "feelingTags": [
+          "calm"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "good_composition"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_vgfwvt8ttk4r": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [
+          "ast_833atnwgxzar"
+        ],
+        "scores": {
+          "technical": 6,
+          "composition": 6,
+          "storytelling": 8,
+          "emotional": 8
+        },
+        "feelingTags": [
+          "joy"
+        ],
+        "printSuitability": "needs_edit",
+        "reasonCodes": [
+          "peak_moment"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_fxh7ehvm2jdh": {
+        "selected": false,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 7,
+          "composition": 6,
+          "storytelling": 4,
+          "emotional": 4
+        },
+        "feelingTags": [],
+        "printSuitability": null,
+        "reasonCodes": [
+          "no_clear_subject"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_59e7gab9kmtg": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 8,
+          "composition": 7,
+          "storytelling": 8,
+          "emotional": 7
+        },
+        "feelingTags": [
+          "togetherness"
+        ],
+        "printSuitability": null,
+        "reasonCodes": [
+          "group_complete"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_aqcnztw4qxkz": {
+        "selected": true,
+        "pinned": false,
+        "alternatives": [],
+        "scores": {
+          "technical": 9,
+          "composition": 8,
+          "storytelling": 5,
+          "emotional": "unknown"
+        },
+        "feelingTags": [
+          "awe"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "good_composition"
+        ],
+        "uniqueMoment": null
+      },
+      "ast_jr93jbxkfy4e": {
+        "selected": true,
+        "pinned": true,
+        "alternatives": [
+          "ast_aqcnztw4qxkz"
+        ],
+        "scores": {
+          "technical": 8,
+          "composition": 8,
+          "storytelling": 8,
+          "emotional": 8
+        },
+        "feelingTags": [
+          "awe",
+          "pride"
+        ],
+        "printSuitability": "suitable",
+        "reasonCodes": [
+          "emotional_significance",
+          "good_composition"
+        ],
+        "uniqueMoment": null
+      }
+    },
+    "comparisons": [
+      {
+        "comparisonId": "cmp_example001",
+        "assetIdA": "ast_b7e4cs5eef9z",
+        "assetIdB": "ast_pj9a7r52pqrv",
+        "outcome": "b",
+        "reasonCodes": [
+          "peak_moment"
+        ],
+        "context": "family",
+        "eventId": "evt_5v5nha8gmzfb"
+      },
+      {
+        "comparisonId": "cmp_example002",
+        "assetIdA": "ast_b7e4cs5eef9z",
+        "assetIdB": "ast_tp9phrxcy42h",
+        "outcome": "a",
+        "reasonCodes": [
+          "exposure_problem"
+        ],
+        "context": "family",
+        "eventId": "evt_5v5nha8gmzfb"
+      },
+      {
+        "comparisonId": "cmp_example003",
+        "assetIdA": "ast_pj9a7r52pqrv",
+        "assetIdB": "ast_tp9phrxcy42h",
+        "outcome": "a",
+        "reasonCodes": [],
+        "context": "family",
+        "eventId": "evt_5v5nha8gmzfb"
+      },
+      {
+        "comparisonId": "cmp_example004",
+        "assetIdA": "ast_66jsb7wkq4kw",
+        "assetIdB": "ast_jbzgwyxqjnn6",
+        "outcome": "b",
+        "reasonCodes": [
+          "sharp_focus"
+        ],
+        "context": "burst",
+        "eventId": "evt_zbf8gr46qexs"
+      },
+      {
+        "comparisonId": "cmp_example005",
+        "assetIdA": "ast_66jsb7wkq4kw",
+        "assetIdB": "ast_znhdr448ybx9",
+        "outcome": "tie",
+        "reasonCodes": [],
+        "context": "burst",
+        "eventId": "evt_zbf8gr46qexs"
+      },
+      {
+        "comparisonId": "cmp_example006",
+        "assetIdA": "ast_jbzgwyxqjnn6",
+        "assetIdB": "ast_znhdr448ybx9",
+        "outcome": "skip",
+        "reasonCodes": [],
+        "context": "burst",
+        "eventId": "evt_zbf8gr46qexs"
+      }
+    ],
+    "rubric": {
+      "schemaVersion": "1.0.0",
+      "kind": "pmbp.rubric",
+      "rubricId": "rub_provisional01",
+      "version": "0.1.0",
+      "status": "provisional",
+      "title": "Provisional expert rubric",
+      "scales": [
+        {
+          "key": "technical",
+          "label": "Technical quality",
+          "question": "How well is the photo executed: focus, exposure, noise, motion?",
+          "anchors": [
+            {
+              "min": 1,
+              "max": 2,
+              "text": "Unusable: subject lost to blur, exposure or noise."
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "text": "Clear flaws that are visible at album size."
+            },
+            {
+              "min": 5,
+              "max": 6,
+              "text": "Acceptable: minor softness or exposure issues."
+            },
+            {
+              "min": 7,
+              "max": 8,
+              "text": "Clean: sharp where it matters, well exposed."
+            },
+            {
+              "min": 9,
+              "max": 10,
+              "text": "Excellent: holds up at large print size."
+            }
+          ]
+        },
+        {
+          "key": "composition",
+          "label": "Composition",
+          "question": "How well do framing, balance and timing serve the subject?",
+          "anchors": [
+            {
+              "min": 1,
+              "max": 2,
+              "text": "Subject cut off or lost in the frame."
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "text": "Awkward framing or strong distractions."
+            },
+            {
+              "min": 5,
+              "max": 6,
+              "text": "Readable, ordinary framing."
+            },
+            {
+              "min": 7,
+              "max": 8,
+              "text": "Deliberate framing with a clear subject."
+            },
+            {
+              "min": 9,
+              "max": 10,
+              "text": "Striking and balanced; nothing to change."
+            }
+          ]
+        },
+        {
+          "key": "storytelling",
+          "label": "Storytelling",
+          "question": "How much of the event does this single frame explain?",
+          "anchors": [
+            {
+              "min": 1,
+              "max": 2,
+              "text": "No sense of what was happening."
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "text": "A fragment: needs other photos to make sense."
+            },
+            {
+              "min": 5,
+              "max": 6,
+              "text": "Shows where and who, little of what."
+            },
+            {
+              "min": 7,
+              "max": 8,
+              "text": "Shows the moment and its setting."
+            },
+            {
+              "min": 9,
+              "max": 10,
+              "text": "The whole event in one frame."
+            }
+          ]
+        },
+        {
+          "key": "emotional",
+          "label": "Emotional significance",
+          "question": "How much would the family miss this photo if it were gone?",
+          "anchors": [
+            {
+              "min": 1,
+              "max": 2,
+              "text": "Would not be missed."
+            },
+            {
+              "min": 3,
+              "max": 4,
+              "text": "Pleasant, easily replaced."
+            },
+            {
+              "min": 5,
+              "max": 6,
+              "text": "A nice reminder of the day."
+            },
+            {
+              "min": 7,
+              "max": 8,
+              "text": "A moment people will ask to see again."
+            },
+            {
+              "min": 9,
+              "max": 10,
+              "text": "Irreplaceable for the people in it."
+            }
+          ]
+        }
+      ],
+      "feelingTags": [
+        {
+          "code": "joy",
+          "label": "Joy"
+        },
+        {
+          "code": "pride",
+          "label": "Pride"
+        },
+        {
+          "code": "togetherness",
+          "label": "Togetherness"
+        },
+        {
+          "code": "tenderness",
+          "label": "Tenderness"
+        },
+        {
+          "code": "calm",
+          "label": "Calm"
+        },
+        {
+          "code": "awe",
+          "label": "Awe"
+        },
+        {
+          "code": "humour",
+          "label": "Humour"
+        },
+        {
+          "code": "nostalgia",
+          "label": "Nostalgia"
+        },
+        {
+          "code": "bittersweet",
+          "label": "Bittersweet"
+        }
+      ],
+      "reasonCodes": [
+        {
+          "code": "peak_moment",
+          "label": "Peak of the moment",
+          "polarity": "keep"
+        },
+        {
+          "code": "emotional_significance",
+          "label": "Matters to the people in it",
+          "polarity": "keep"
+        },
+        {
+          "code": "group_complete",
+          "label": "Everyone is in the frame",
+          "polarity": "keep"
+        },
+        {
+          "code": "best_of_cluster",
+          "label": "Best of similar shots",
+          "polarity": "keep"
+        },
+        {
+          "code": "sharp_focus",
+          "label": "Sharp where it matters",
+          "polarity": "keep"
+        },
+        {
+          "code": "good_composition",
+          "label": "Well composed",
+          "polarity": "keep"
+        },
+        {
+          "code": "good_light",
+          "label": "Flattering light",
+          "polarity": "keep"
+        },
+        {
+          "code": "tells_story",
+          "label": "Tells the story",
+          "polarity": "keep"
+        },
+        {
+          "code": "weaker_duplicate",
+          "label": "Weaker than a similar shot",
+          "polarity": "reject"
+        },
+        {
+          "code": "motion_blur",
+          "label": "Motion blur",
+          "polarity": "reject"
+        },
+        {
+          "code": "out_of_focus",
+          "label": "Out of focus",
+          "polarity": "reject"
+        },
+        {
+          "code": "exposure_problem",
+          "label": "Too dark or too bright",
+          "polarity": "reject"
+        },
+        {
+          "code": "awkward_framing",
+          "label": "Awkward framing",
+          "polarity": "reject"
+        },
+        {
+          "code": "eyes_closed",
+          "label": "Eyes closed or mid-blink",
+          "polarity": "reject"
+        },
+        {
+          "code": "no_clear_subject",
+          "label": "No clear subject",
+          "polarity": "reject"
+        },
+        {
+          "code": "distracting_background",
+          "label": "Distracting background",
+          "polarity": "reject"
+        },
+        {
+          "code": "personal_preference",
+          "label": "Personal preference",
+          "polarity": "either"
+        }
+      ]
+    },
+    "splitConfig": {
+      "seed": "pmbp-split-v1",
+      "ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+      },
+      "overrides": {}
+    }
+  }
+}

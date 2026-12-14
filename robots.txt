@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Staging: indexing disabled. See docs/LAUNCH-CHECKLIST.md

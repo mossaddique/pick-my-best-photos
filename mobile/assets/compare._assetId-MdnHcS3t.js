@@ -1,0 +1,1 @@
+import{o as e}from"./matchContext-zDGlrR6d.js";import{t}from"./Screen-C9Qwexcv.js";var n=e(),r=()=>(0,n.jsx)(t,{title:`Something went wrong`,back:`/results`,children:(0,n.jsx)(`p`,{children:`The comparison couldn't be shown.`})});export{r as errorComponent};

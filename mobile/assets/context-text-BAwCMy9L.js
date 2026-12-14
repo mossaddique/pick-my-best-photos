@@ -1,0 +1,1 @@
+var e={family:`Family album — people and moments first`,travel:`Travel — places and views`,social:`Sharing with friends`,print:`Prints — sharpness and resolution matter`,burst:`Bursts — best single take`,custom:`Something else`};export{e as t};
